@@ -1,0 +1,68 @@
+name: PBI
+description: Product backlog item for sprint planning and delivery
+title: "[PBI] "
+labels: ["type:pbi"]
+projects: ["detectOrg/4"]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which product owns this backlog item?
+      options:
+        - Ferlin
+        - iDetect
+        - iManufacture
+    validations:
+      required: true
+  - type: input
+    id: parent-feature
+    attributes:
+      label: Parent Feature
+      description: Optional. Link the parent feature issue if this PBI belongs to one.
+      placeholder: "#123 or detectOrg/repo#123"
+  - type: textarea
+    id: story-or-problem
+    attributes:
+      label: User Story Or Problem
+      description: Describe the user story, job to be done, or concrete problem.
+      placeholder: |
+        As a ...
+        I want ...
+        So that ...
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Specific, testable conditions for this PBI.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation
+      description: What checks, tests, smoke tests, or review steps prove this is done?
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: implementation-checklist
+    attributes:
+      label: Implementation Checklist
+      description: Optional checklist for small implementation steps. Do not create separate Task issues.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Additional context, links, mockups, dependencies, or risks.

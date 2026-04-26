@@ -1,0 +1,61 @@
+name: Feature
+description: Group related PBIs under one product outcome
+title: "[Feature] "
+labels: ["type:feature"]
+projects: ["detectOrg/4"]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which product owns this feature?
+      options:
+        - Ferlin
+        - iDetect
+        - iManufacture
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What user or business outcome should this feature deliver?
+      placeholder: Describe the outcome in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in scope, and what is explicitly out of scope?
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: child-pbis
+    attributes:
+      label: Child PBIs
+      description: Link child PBIs once they exist.
+      placeholder: |
+        - #...
+        - detectOrg/other-repo#...
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done When
+      description: What must be true before this feature can be closed?
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Dependencies, risks, links, or implementation context.
